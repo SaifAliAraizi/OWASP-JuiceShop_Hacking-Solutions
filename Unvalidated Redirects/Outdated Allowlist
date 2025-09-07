@@ -1,0 +1,13 @@
+Let us redirect you to one of our crypto currency addresses
+
+    Log in to the application with any user.
+
+    Visit the Your Basket page and expand the Payment and Merchandise sections with the "credit card"-button.
+
+    Perceive that all donation links are passed through the to parameter of the route /redirect
+
+    Open main.js in your browser’s DevTools or you can use burpsuite target panel to scan and further check this link iin repeater tab by sending main.js into repeater.
+
+    Searching for /redirect?to= and stepping through all matches you will notice three functions that are called only from hidden buttons on the Your Basket page:
+    
+    Open one of the three, e.g. http://localhost:3000/redirect?to=https://blockchain.info/address/1AbKfgvw9psQ41NbLi8kufDQTezwG8DRZm to solve the challenge.

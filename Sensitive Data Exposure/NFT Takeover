@@ -1,0 +1,15 @@
+
+Take over the wallet containing our official Soul Bound Token
+
+    Go to the About Us section and check for the comment "Please send me the juicy chatbot NFT in my wallet at http://localhost:3000/#/juicy-nft".
+
+    Find the 12 word seedphrase of the crypto wallet in that comment "purpose betray marriage blame crunch monitor spin slide donate sport lift clutch".
+
+    Visit /juicy-nft in the Juice Shop App.
+
+    You can see an input box to enter the private keys of the wallet to access the NFT.
+
+    Use the seedphrase found in the comment to derive the private key of the first Ethereum wallet. You can visit https://iancoleman.io/bip39/ to get the same.
+
+    Enter the private key derived in the input box "0x5bcc3e9d38baa06e7bfaab80ae5957bbe8ef059e640311d7d6d465e6bc948e3e".
+

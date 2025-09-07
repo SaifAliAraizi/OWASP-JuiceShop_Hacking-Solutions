@@ -1,0 +1,16 @@
+Give a devastating zero-star feedback to the store
+
+Place an order that makes you rich. Visit the Contact Us form and put in a Comment text. Also solve the CAPTCHA at the bottom of the form.
+
+The Submit button is still disabled because you did not select a Rating yet.
+
+Inspect the Submit button with your DevTools and note the disabled attribute of the <button> HTML tag
+
+Double click on disabled attribute to select it and then delete it from the tag.
+    
+
+The Submit button is now enabled.
+
+Click the Submit button to solve the challenge.
+
+You can verify the feedback was saved by checking the Customer Feedback widget on the About Us page.

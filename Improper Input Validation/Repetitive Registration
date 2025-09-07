@@ -1,0 +1,15 @@
+
+Follow the DRY principle while registering a user
+
+    Go to http://localhost:3000/#/register.
+
+    Fill out all required information except the Password and Repeat Password field.
+
+    Type e.g. 12345 into the Password field.
+
+    Now type 12345 into the Repeat Password field. While typing the numbers you will see Passwords do not match errors until you reach 12345.
+
+    Finally, go back to the Password field and change it into any other password. The Repeat Password field does not show the expected error.
+
+    Submit the form with Register which will solve this challenge.
+

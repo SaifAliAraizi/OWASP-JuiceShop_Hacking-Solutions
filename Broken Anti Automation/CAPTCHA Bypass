@@ -1,0 +1,2 @@
+Go to customer feedback and fill out all the form and turn on your burpsuite proxy.
+After getting the /feedback proxy including details with all the feedback form and captcha question in burpsuite send it to repeater and try to send the same request multiple time iteratively this will solve your problem. 

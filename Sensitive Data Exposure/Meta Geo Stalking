@@ -1,0 +1,18 @@
+Determine the answer to John’s security question
+
+    Go to the photo wall and search for the photo that has been posted by the user j0hNny.
+
+    Download that photo.
+
+    Check the metadata of the photo. You can use various tools online like https://exifinfo.org/
+
+    When viewing the metadata, you can see the coordinates of where the photo was taken. The coordinates are 36.958717N 84.348217W
+
+    Search for these coordinates on Google to find out in which forest the photo was taken. It can be seen that the Daniel Boone National Forest is located on these coordinates.
+
+    Go to the login page and click on Forgot your password?.
+
+    Fill in john@juice-sh.op as the email and Daniel Boone National Forest as the answer of the security question.
+
+    Choose a new password and click on Change.
+

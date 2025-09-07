@@ -1,0 +1,31 @@
+Order the Christmas special offer of 2014
+
+    Open http://localhost:3000/#/search and reload the page with F5 while observing the Network tab in your browser’s DevTools
+
+    Recognize the GET request http://localhost:3000/rest/products/search?q= which returns the product data.
+
+    Submitting any SQL payloads via the Search field in the navigation bar will do you no good, as it is only applying filters onto the entire data set what was retrieved with a singular call upon loading the page.
+
+    In that light, the q= parameter on the http://localhost:3000/rest/products/search endpoint would not even be needed, but might be a relic from a different implementation of the search functionality. Test this theory by submitting http://localhost:3000/rest/products/search?q=orange which should give you a result such as
+    JSON search result for orange keyword
+
+    Submit '; as q via http://localhost:3000/rest/products/search?q=';
+
+    You will receive an error page with a SQLITE_ERROR: syntax error mentioned, indicating that SQL Injection is indeed possible.
+    
+    
+
+You are now in the area of Blind SQL Injection, where trying create valid queries is a matter of patience, observance and a bit of luck.
+
+Varying the payload into '-- for q results in a SQLITE_ERROR: incomplete input. This error happens due to two (now unbalanced) parenthesis in the query.
+
+Using '))-- for q fixes the syntax and successfully retrieves all products, including the (logically deleted) Christmas offer. Take note of its id (which should be 10)
+JSON search result with the Christmas special
+
+Go to http://localhost:3000/#/login and log in as any user.
+
+Now open the proxy in burpsuite and click on add to cart on any item then you will got api/BasketItems.
+
+After this scroll down in request area and send to repeater.
+In repeater tab edit the productId with required productId in our case is 10 then replace existing ProductId with 10 and click on send button. 
+Now proceed to checkout your challeneg will be solved.

@@ -1,0 +1,18 @@
+Input: test
+SQL: SELECT * FROM Users WHERE email='test';
+
+Input: test'
+SQL: SELECT * FROM Users WHERE email='test'';
+
+
+Input: test' OR 1=1; --
+SQL: SELECT * FROM Users WHERE email='test' OR 1=1; --';
+
+1 admin
+2
+3
+4
+5
+
+Input: test' (sleep 10)
+SQL: SELECT * FROM Users WHERE email='test' OR 1=1; --';

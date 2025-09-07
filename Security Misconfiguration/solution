@@ -1,0 +1,3 @@
+Go to complain section and upload this xml payload file.
+
+Beacuse there is flaw in code that we can upload xml file which can be malicious. We have find this flaw in main.js by inspecting and checking error Debugger tab and seen in code that its accept xml file for uploading.

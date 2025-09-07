@@ -1,0 +1,11 @@
+
+Solution:
+
+Read our privacy policy
+
+1. Log in to the application with any user.
+
+2. Open the dropdown menu on your profile picture and choose Privacy & Security.
+
+3. You will find yourself on http://localhost:3000/#/privacy-security/privacy-policy which instantly solves this challenge for you.
+
